@@ -1,0 +1,10 @@
+.App { text-align: center; }
+.content {
+  background: #282c34;
+  padding: 20px;
+  border-radius: 15px;
+  display: inline-block;
+  margin-top: 50px;
+  color: white;
+}
+.hobby-section { margin: 20px 0; border: 1px solid #61dafb; padding: 10px; border-radius: 10px; }

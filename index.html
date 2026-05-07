@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>React CDN Lab</title>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; background-color: #f0f2f5; }
+        .container { text-align: center; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #61dafb; }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+        // 1. Класовий компонент
+        class ClassComponent extends React.Component {
+            render() {
+                return (
+                    <div style={{borderBottom: '1px solid #ccc', marginBottom: '10px', paddingBottom: '10px'}}>
+                        <h2>Мій Хобі (Класовий компонент)</h2>
+                        <p>Я захоплююся фотографією та подорожами.</p>
+                    </div>
+                );
+            }
+        }
+
+        // 2. Функціональний компонент
+        const FunctionalComponent = () => {
+            return (
+                <div>
+                    <h2>Моє Хобі (Функціональний компонент)</h2>
+                    <p>Мені подобається вивчати нові технології та програмування на JavaScript!</p>
+                </div>
+            );
+        };
+
+        // Головний додаток
+        const App = () => (
+            <div className="container">
+                <h1>Лабораторна робота: React.js</h1>
+                <ClassComponent />
+                <FunctionalComponent />
+            </div>
+        );
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+</body>
+</html>
